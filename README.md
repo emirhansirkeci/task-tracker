@@ -1,6 +1,6 @@
 # Task CLI
 
-A simple command-line task tracker built with Node.js. This project allows you to manage your tasks directly from the terminal without any external frameworks.
+A simple command-line task tracker built with Node.js. This project allows you to manage your tasks directly from the terminal without any external frameworks. It is based on the Task Tracker project from [roadmap.sh](https://roadmap.sh/projects/task-tracker).
 
 ## Features
 
